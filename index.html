@@ -5,17 +5,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Products - Arè Atelier</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
     <header class="site-header">
 
-        <!-- Logo: a link back main page -->
-        <a href="#" class="logo">Arè Atelier</a>
+        <!-- Left: hamburger (mobile/iPad) -->
+        <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">
+            <img src="images/menu.png" alt="">
+            <span class="visually-hidden">Open menu</span>
+        </button>
 
         <!-- Navigation -->
-        <nav class="main-nav" aria-label="Main navigation">
+        <nav id="main-nav" class="main-nav" aria-label="Main navigation">
             <ul class="nav-list">
 
                 <li class="has-submenu">
@@ -39,6 +43,9 @@
 
             </ul>
         </nav>
+
+        <!-- Logo: a link back main page -->
+        <a href="index.html" class="logo">arè atelier</a>
 
     </header>
 
