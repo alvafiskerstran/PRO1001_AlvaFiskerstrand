@@ -14,8 +14,17 @@
    1. VARIABLES START
    ========================================================= */
 :root {
+    /* Colors */
+    --color-text: #000000;
+    --color-background: #ffffff;
+    --color-border: #bdbdbd;
 
-
+    /* Fonts */
+    --font-main: Arial, sans-serif;
+    /* Copperplate is installed on Mac/iOS, fallbacks for other devices */
+    --font-logo: "Copperplate", "Copperplate Gothic Light", "Copperplate Gothic", Georgia, serif;
+    --font-heading: var(--font-logo);
+}
 
 /* =========================================================
    1. VARIABLES END
@@ -25,8 +34,59 @@
 /* =========================================================
    2. BASE STYLES START (used on the whole site)
    ========================================================= */
+* {
+    box-sizing: border-box;
+}
 
+body {
+    margin: 0;
+    font-family: var(--font-main);
+    color: var(--color-text);
+    background-color: var(--color-background);
+    line-height: 1.5;
+}
 
+img {
+    max-width: 100%;
+    display: block
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+button {
+    font: inherit;
+    color: inherit;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+}
+
+a:focus-visible,
+button:focus-visible,
+select:focus-visible,
+input:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+}
 
 /* =========================================================
    2. BASE STYLES END
@@ -47,15 +107,11 @@
 
 /* ---------- Header: iPad (768px and up) ---------- */
 
-@media (min-width: 768px) {
-
-}
+@media (min-width: 768px) {}
 
 /* ---------- Header: PC (1024px and up) ---------- */
 
-@media (min-width: 1024px) {
-
-}
+@media (min-width: 1024px) {}
 
 /* =========================================================
    3. HEADER END
