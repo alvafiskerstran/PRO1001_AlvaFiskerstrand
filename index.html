@@ -10,19 +10,23 @@
 
 <body>
 
+    <!-- =====================================================
+     HEADER START
+     ===================================================== -->
+
     <header class="site-header">
 
-        <!-- Left: hamburger (mobile/iPad) -->
+        <!-- 1. Hamburger (Left)(mobile/iPad) -->
         <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">
             <img src="images/menu.png" alt="">
             <span class="visually-hidden">Open menu</span>
         </button>
 
-        <!-- Navigation -->
+        <!-- 2. Navigation (PC: left, mobile/iPad: inside hamburger menu) -->
         <nav id="main-nav" class="main-nav" aria-label="Main navigation">
             <ul class="nav-list">
 
-                <!-- Search field: only shown inside the mobile menu -->
+                <!-- 2a.Search field: only shown inside the mobile menu -->
                 <form class="nav-search" role="search" action="index.html">
                     <label for="search-mobile" class="visually-hidden">Search products</label>
                     <input type="search" id="search-mobile" name="q" placeholder="Search...">
@@ -50,13 +54,13 @@
             </ul>
         </nav>
 
-        <!-- Logo: a link back main page -->
+        <!-- 3. Logo: a link back main page (middle) -->
         <a href="index.html" class="logo">arè atelier</a>
 
-        <!-- Right side: currency, search, log in, cart -->
+        <!-- 4. Right side: currency, search, log in, cart -->
         <div class="header-actions">
 
-            <!-- Currency -->
+            <!-- 4a. Currency -->
             <div class="currency">
                 <label for="currency-select" class="visually-hidden">Currency</label>
                 <select id="currency-select">
@@ -68,19 +72,19 @@
             </div>
 
             <div class="header-icons">
-                <!-- Search -->
+                <!-- 4b. Search -->
                 <button class="header-icon search-button" aria-expanded="false" aria-controls="header-search">
                     <img src="images/search.svg" alt="">
                     <span class="visually-hidden">Search</span>
                 </button>
 
-                <!-- Log in -->
+                <!-- 4c. Log in -->
                 <a href="#" class="header-icon">
                     <img src="images/login.svg" alt="">
                     <span class="visually-hidden">Log in</span>
                 </a>
 
-                <!-- Cart -->
+                <!-- 4d.Cart -->
                 <a href="#" class="header-icon">
                     <img src="images/cart.svg" alt="">
                     <span class="visually-hidden">Shopping cart</span>
@@ -88,14 +92,17 @@
             </div>
         </div>
 
-        <!-- Search field for PC: opens when the search icon is clicked -->
+        <!-- 5. Search field for PC: opens when the search icon is clicked -->
         <form id="header-search" class="header-search" role="search" action="index.html">
             <label for="search-desktop" class="visually-hidden">Search</label>
             <input type="search" id="search-desktop" name="q" placeholder="Search...">
         </form>
 
-
     </header>
+
+    <!-- =====================================================
+     HEADER END
+     ===================================================== -->
 
 </body>
 
