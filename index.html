@@ -98,8 +98,6 @@
             <input type="search" id="search-desktop" name="q" placeholder="Search...">
         </form>
 
-        <script src="js/menu.js"></script>
-
     </header>
 
     <!-- =====================================================
@@ -121,48 +119,237 @@
             </div>
         </section>
 
-          <!-- Products: toolbar with filters and the product cards -->
-    <section class="products">
+        <!-- Products: toolbar with filters and the product cards -->
+        <section class="products">
 
-        <!-- Heading for screen readers (hidden visually) -->
-        <h2 class="visually-hidden">Products</h2>
+            <!-- Heading for screen readers (hidden visually) -->
+            <h2 class="visually-hidden">Products</h2>
 
-        <!-- Toolbar: category and sort dropdowns -->
-        <div class="product-toolbar">
+            <!-- Toolbar: category and sort dropdowns -->
+            <div class="product-toolbar">
 
-            <!-- Category dropdown -->
-            <div class="category-filter">
-                <label for="category-select" class="visually-hidden">Category</label>
-                <select id="category-select">
-                    <option value="all">Category</option>
-                    <option value="tops">Tops</option>
-                    <option value="trousers">Trousers</option>
-                    <option value="dresses">Dresses</option>
-                </select>
+                <!-- Category dropdown -->
+                <div class="category-filter">
+                    <label for="category-select" class="visually-hidden">Category</label>
+                    <select id="category-select">
+                        <option value="all">Category</option>
+                        <option value="tops">Tops</option>
+                        <option value="trousers">Trousers</option>
+                        <option value="dresses">Dresses</option>
+                    </select>
+                </div>
+
+                <!-- Sort dropdown -->
+                <div class="sort-filter">
+                    <label for="sort-select" class="visually-hidden">Sort by</label>
+                    <select id="sort-select">
+                        <option value="recommended">Sort by</option>
+                        <option value="price-low">Price: low to high</option>
+                        <option value="price-high">Price: high to low</option>
+                    </select>
+                </div>
+
             </div>
 
-            <!-- Sort dropdown -->
-            <div class="sort-filter">
-                <label for="sort-select" class="visually-hidden">Sort by</label>
-                <select id="sort-select">
-                    <option value="recommended">Sort by</option>
-                    <option value="price-low">Price: low to high</option>
-                    <option value="price-high">Price: high to low</option>
-                </select>
-            </div>
+            <!-- Product cards -->
+            <ul id="product-grid" class="product-grid">
 
-        </div>
+                <!-- Card 1 -->
+                <li class="card" data-category="tops">
+                    <img class="card-image" src="images/elvira-top.webp"
+                        alt="A white boat-neck top with a straight line across the shoulders" width="133" height="144"
+                        loading="lazy">
 
-        <!-- Product cards are added here with JavaScript -->
-        <div id="product-grid" class="product-grid"></div>
+                    <h3 class="card-title">
+                        <a href="product.html?id=1">Elvira Top</a>
+                    </h3>
 
-    </section>
+                    <!-- Shown when "Buy it" is selected -->
+                    <div class="card-info card-buy">
+                        <p class="card-price">799 kr</p>
+                        <p class="card-sub">Sewn by Ana and her team in Portugal</p>
+                    </div>
+
+                    <!-- Shown when "Make it" is selected -->
+                    <div class="card-info card-make">
+                        <p class="card-price">Pattern: 100 kr</p>
+                        <p class="card-sub">Level: Beginner</p>
+                        <p class="card-sub">Approx. 4 hours</p>
+                    </div>
+                </li>
+
+                <!-- Card 2 -->
+                <li class="card" data-category="dresses">
+                    <img class="card-image" src="images/ana-dress.webp"
+                        alt="Model wearing a long silver dress" width="133" height="144"
+                        loading="lazy">
+
+                    <h3 class="card-title">
+                        <a href="product.html?id=2">Ana Dress</a>
+                    </h3>
+
+                    <div class="card-info card-buy">
+                        <p class="card-price">899 kr</p>
+                        <p class="card-sub">Sewn by Ana and her team in Portugal</p>
+                    </div>
+
+                    <div class="card-info card-make">
+                        <p class="card-price">Pattern: 125 kr</p>
+                        <p class="card-sub">Level: Intermediate</p>
+                        <p class="card-sub">Approx. 6 hours</p>
+                    </div>
+                </li>
+
+                <!-- Card 3 -->
+                <li class="card" data-category="tops">
+                    <img class="card-image" src="images/emma-top.webp"
+                        alt="Model wearing a white silk top with long sleeves and a scarf around the neck" width="133" height="144"
+                        loading="lazy">
+
+                    <h3 class="card-title">
+                        <a href="product.html?id=3">Emma Top</a>
+                    </h3>
+
+                    <div class="card-info card-buy">
+                        <p class="card-price">899 kr</p>
+                        <p class="card-sub">Sewn by Ana and her team in Portugal</p>
+                    </div>
+
+                    <div class="card-info card-make">
+                        <p class="card-price">Pattern: 125 kr</p>
+                        <p class="card-sub">Level: Intermediate</p>
+                        <p class="card-sub">Approx. 8 hours</p>
+                    </div>
+                </li>
+
+                <!-- Card 4 -->
+                <li class="card" data-category="trousers">
+                    <img class="card-image" src="images/mari-trousers.webp"
+                        alt="Model wearing white linen trousers with an asymmetric fold-over waist" width="133" height="144"
+                        loading="lazy">
+
+                    <h3 class="card-title">
+                        <a href="product.html?id=4">Mari Trousers</a>
+                    </h3>
+
+                    <div class="card-info card-buy">
+                        <p class="card-price">899 kr</p>
+                        <p class="card-sub">Sewn by Ana and her team in Portugal</p>
+                    </div>
+
+                    <div class="card-info card-make">
+                        <p class="card-price">Pattern: 125 kr</p>
+                        <p class="card-sub">Level: Intermediate</p>
+                        <p class="card-sub">Approx. 9 hours</p>
+                    </div>
+                </li>
+
+                 <!-- Card 5 -->
+                <li class="card" data-category="tops">
+                    <img class="card-image" src="images/elsa-top.webp"
+                        alt="A white cotton top with a gathered waist" width="133" height="144"
+                        loading="lazy">
+
+                    <h3 class="card-title">
+                        <a href="product.html?id=5">Elsa Top</a>
+                    </h3>
+
+                    <!-- Shown when "Buy it" is selected -->
+                    <div class="card-info card-buy">
+                        <p class="card-price">799 kr</p>
+                        <p class="card-sub">Sewn by Ana and her team in Portugal</p>
+                    </div>
+
+                    <!-- Shown when "Make it" is selected -->
+                    <div class="card-info card-make">
+                        <p class="card-price">Pattern: 100 kr</p>
+                        <p class="card-sub">Level: Beginner</p>
+                        <p class="card-sub">Approx. 5 hours</p>
+                    </div>
+                </li>
+
+                 <!-- Card 6 -->
+                <li class="card" data-category="dresses">
+                    <img class="card-image" src="images/hedda-dress.webp"
+                        alt="Model wearing a sleeveless white silk dress with a deep neckline" width="133" height="144"
+                        loading="lazy">
+
+                    <h3 class="card-title">
+                        <a href="product.html?id=6">Hedda Dress</a>
+                    </h3>
+
+                    <!-- Shown when "Buy it" is selected -->
+                    <div class="card-info card-buy">
+                        <p class="card-price">999 kr</p>
+                        <p class="card-sub">Sewn by Ana and her team in Portugal</p>
+                    </div>
+
+                    <!-- Shown when "Make it" is selected -->
+                    <div class="card-info card-make">
+                        <p class="card-price">Pattern: 150 kr</p>
+                        <p class="card-sub">Level: Advanced</p>
+                        <p class="card-sub">Approx. 10 hours</p>
+                    </div>
+                </li>
+
+                <!-- Card 7 -->
+                <li class="card" data-category="dresses">
+                    <img class="card-image" src="images/sara-dress.webp"
+                        alt="A long white linen dress with an off-shoulder neckline" width="133" height="144"
+                        loading="lazy">
+
+                    <h3 class="card-title">
+                        <a href="product.html?id=7">Sara Dress</a>
+                    </h3>
+
+                    <!-- Shown when "Buy it" is selected -->
+                    <div class="card-info card-buy">
+                        <p class="card-price">799 kr</p>
+                        <p class="card-sub">Sewn by Ana and her team in Portugal</p>
+                    </div>
+
+                    <!-- Shown when "Make it" is selected -->
+                    <div class="card-info card-make">
+                        <p class="card-price">Pattern: 100 kr</p>
+                        <p class="card-sub">Level: Beginner</p>
+                        <p class="card-sub">Approx. 5 hours</p>
+                    </div>
+                </li>
+
+                <!-- Card 8 -->
+                <li class="card" data-category="trousers">
+                    <img class="card-image" src="images/thea-trousers.webp"
+                        alt="Model wearing grey wool trousers with wide legs and a tie waist" width="133" height="144"
+                        loading="lazy">
+
+                    <h3 class="card-title">
+                        <a href="product.html?id=8">Thea Trousers</a>
+                    </h3>
+
+                    <!-- Shown when "Buy it" is selected -->
+                    <div class="card-info card-buy">
+                        <p class="card-price">999 kr</p>
+                        <p class="card-sub">Sewn by Ana and her team in Portugal</p>
+                    </div>
+
+                    <!-- Shown when "Make it" is selected -->
+                    <div class="card-info card-make">
+                        <p class="card-price">Pattern: 150 kr</p>
+                        <p class="card-sub">Level: Advanced</p>
+                        <p class="card-sub">Approx. 9 hours</p>
+                    </div>
+                </li>
+
+            </ul>
+
+        </section>
 
     </main>
 
     <!-- =====================================================
      PRODUCTS END
      ===================================================== -->
+    <script src="js/menu.js"></script>
 </body>
 
 </html>
