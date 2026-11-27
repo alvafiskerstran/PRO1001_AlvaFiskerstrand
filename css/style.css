@@ -95,6 +95,26 @@ input:focus-visible {
     outline-offset: 3px;
 }
 
+/* ---------- Typography: iPhone (default) ---------- */
+h1 {
+    font-size: 1.5rem;
+    font-family: var(--font-heading);
+}
+
+/* ---------- Typography: iPad (768px and up) ---------- */
+@media (min-width: 768px) {
+    h1 {
+        font-size: 2rem;
+    }
+}
+
+/* ---------- Typography: PC (1024px and up) ---------- */
+@media (min-width: 1024px) {
+    h1 {
+        font-size: 3rem;
+    }
+}
+
 /* =========================================================
    2. BASE STYLES END
    ========================================================= */
