@@ -106,6 +106,63 @@
      HEADER END
      ===================================================== -->
 
+    <!-- =====================================================
+     PRODUCTS START
+     ===================================================== -->
+    <main id="main">
+
+        <!-- Hero: heading and buttons that switch between Buy it and Make it -->
+        <section class="hero">
+            <h1>Made to last...</h1>
+
+            <div class="hero-buttons">
+                <button data-type="buy" aria-pressed="true">Buy it</button>
+                <button data-type="make" aria-pressed="false">Make it</button>
+            </div>
+        </section>
+
+          <!-- Products: toolbar with filters and the product cards -->
+    <section class="products">
+
+        <!-- Heading for screen readers (hidden visually) -->
+        <h2 class="visually-hidden">Products</h2>
+
+        <!-- Toolbar: category and sort dropdowns -->
+        <div class="product-toolbar">
+
+            <!-- Category dropdown -->
+            <div class="category-filter">
+                <label for="category-select" class="visually-hidden">Category</label>
+                <select id="category-select">
+                    <option value="all">Category</option>
+                    <option value="tops">Tops</option>
+                    <option value="trousers">Trousers</option>
+                    <option value="dresses">Dresses</option>
+                </select>
+            </div>
+
+            <!-- Sort dropdown -->
+            <div class="sort-filter">
+                <label for="sort-select" class="visually-hidden">Sort by</label>
+                <select id="sort-select">
+                    <option value="recommended">Sort by</option>
+                    <option value="price-low">Price: low to high</option>
+                    <option value="price-high">Price: high to low</option>
+                </select>
+            </div>
+
+        </div>
+
+        <!-- Product cards are added here with JavaScript -->
+        <div id="product-grid" class="product-grid"></div>
+
+    </section>
+
+    </main>
+
+    <!-- =====================================================
+     PRODUCTS END
+     ===================================================== -->
 </body>
 
 </html>
