@@ -473,6 +473,9 @@ h1 {
    4. PRODUCTS PAGE START
    ========================================================= */
 /* ---------- Products: all screens ---------- */
+
+/* --- Hero --- */
+
 /* Hero: centred heading with space above and below */
 .hero {
     text-align: center;
@@ -508,6 +511,8 @@ h1 {
 .hero-buttons button[aria-pressed="false"]:hover {
     background-color: rgba(0, 0, 0, 0.05);
 }
+
+/* --- Toolbar: category and sort --- */
 
 /* Toolbar: one line across the full width, split in two halves */
 .product-toolbar {
@@ -565,10 +570,110 @@ h1 {
     transform: translateY(-25%) rotate(-135deg);
 }
 
+/* --- Product cards --- */
+
+/* The card is the reference point for the title in the corner */
+.card {
+    position: relative;
+}
+
+/* Black box behind the image: 168 x 245 px (from the design),
+   with the image at the top */
+.card-image {
+    width: 168px;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 168 / 245;
+    object-fit: contain;
+    padding: 15px 17.5px 0;
+    object-position: top;
+    background-color: #000000;
+}
+
+/* Product name on top of the image, top left.
+   White text with a black outline, so it is easy to read on any image */
+.card-title {
+    position: absolute;
+    top: 16px;
+    left: 24px;
+    margin: 0;
+    font-family: var(--font-heading);
+    font-weight: lighter;
+    color: #ffffff;
+    text-shadow:
+        -1px -1px 0 #000000,
+        1px -1px 0 #000000,
+        -1px 1px 0 #000000,
+        1px 1px 0 #000000;
+}
+
+/* Price and details at the bottom of the black box, under the image */
+.card-info {
+    position: absolute;
+    bottom: 16px;
+    left: 17.5px;
+    right: 17.5px;
+    color: #ffffff;
+}
+
+/* Remove the browser's default space around the text */
+.card-info p {
+    margin: 0;
+}
+
+/* Only the "Buy it" information is shown at first */
+.card-make {
+    display: none;
+}
+
+/* When "Make it" is selected, JavaScript adds .show-make to the grid */
+.product-grid.show-make .card-buy {
+    display: none;
+}
+
+.product-grid.show-make .card-make {
+    display: block;
+}
+
+/* Price in bold, slightly larger than the details */
+.card-price {
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+/* Small text for the details under the price */
+.card-sub {
+    font-size: 0.75rem;
+}
+
+/* Narrower text so "Sewn by..." breaks into two lines */
+.card-buy .card-sub {
+    max-width: 11em;
+}
+
+/* --- Product grid --- */
+
+/* Product grid: 2 cards side by side on iPhone */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    justify-items: center;
+    padding: 24px 16px;
+}
+
 /* ---------- Products: iPhone (default, under 768px) ---------- */
 
 /* ---------- Products: iPad (768px and up) ---------- */
-@media (min-width: 768px) {}
+@media (min-width: 768px) {
+
+    /* 4 cards side by side on iPad and PC */
+    .product-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 24px;
+        padding: 32px;
+    }
+}
 
 /* ---------- Products: PC (1024px and up) ---------- */
 @media (min-width: 1024px) {
@@ -576,9 +681,41 @@ h1 {
         font-size: 1.5rem;
         min-width: 180px;
     }
+
+    /* Wider space between the cards, and the grid centred on large screens */
+    .product-grid {
+        gap: 32px;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 48px 32px;
+    }
+
+    /* Larger cards on PC: 253 x 369 px, same proportions as on mobile */
+    .card-image {
+        width: 253px;
+        padding: 23px 26px 0;
+    }
+
+    .card-title {
+        top: 24px;
+        left: 36px;
+        font-size: 1.75rem;
+    }
+
+    .card-info {
+        bottom: 24px;
+        left: 26px;
+        right: 26px;
+    }
+
+    .card-price {
+        font-size: 1.5rem;
+    }
+
+    .card-sub {
+        font-size: 1.125rem;
+    }
 }
-
-
 
 /* =========================================================
    4. PRODUCTS PAGE END
