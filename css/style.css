@@ -469,10 +469,114 @@ h1 {
    3. HEADER END
    ========================================================= */
 
-
 /* =========================================================
    4. PRODUCTS PAGE START
    ========================================================= */
+/* ---------- Products: all screens ---------- */
+/* Hero: centred heading with space above and below */
+.hero {
+    text-align: center;
+    padding: 32px 16px 56px;
+}
+
+/* Buy it and Make it side by side, centred */
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+}
+
+/* Buy it and Make it buttons (not selected):
+   transparent with black border and black text */
+.hero-buttons button {
+    font-size: 1rem;
+    padding: 5px 30px;
+    border: 1px solid var(--color-text);
+    color: var(--color-text);
+    background-color: transparent;
+    transition: background-color 0.2s ease, color 0.2s ease;
+    min-width: 120px;
+}
+
+/* Selected button: black with white text */
+.hero-buttons button[aria-pressed="true"] {
+    background-color: var(--color-text);
+    color: var(--color-background);
+}
+
+/* Light grey on hover for the button that is not selected */
+.hero-buttons button[aria-pressed="false"]:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+/* Toolbar: one line across the full width, split in two halves */
+.product-toolbar {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border-top: 1px solid var(--color-text);
+    border-bottom: 1px solid var(--color-text);
+}
+
+/* Each half holds one dropdown and its arrow */
+.category-filter,
+.sort-filter {
+    position: relative;
+}
+
+/* Line between the two halves */
+.category-filter {
+    border-right: 1px solid var(--color-text);
+}
+
+/* Dropdowns: just the word, without the browser's own look */
+.category-filter select,
+.sort-filter select {
+    appearance: none;
+    width: 100%;
+    font: inherit;
+    padding: 4px 40px;
+    border: none;
+    background: transparent;
+    color: var(--color-text);
+    cursor: pointer;
+    text-align: center;
+    text-align-last: center;
+}
+
+/* Thin arrow (chevron), same style as the header menu */
+.category-filter::after,
+.sort-filter::after {
+    content: "";
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    width: 6px;
+    height: 6px;
+    border-right: 1.5px solid currentColor;
+    border-bottom: 1.5px solid currentColor;
+    transform: translateY(-75%) rotate(45deg);
+    transition: transform 0.2s ease;
+    pointer-events: none;
+}
+
+/* Arrow points up while the dropdown is in use */
+.category-filter:focus-within::after,
+.sort-filter:focus-within::after {
+    transform: translateY(-25%) rotate(-135deg);
+}
+
+/* ---------- Products: iPhone (default, under 768px) ---------- */
+
+/* ---------- Products: iPad (768px and up) ---------- */
+@media (min-width: 768px) {}
+
+/* ---------- Products: PC (1024px and up) ---------- */
+@media (min-width: 1024px) {
+    .hero-buttons button {
+        font-size: 1.5rem;
+        min-width: 180px;
+    }
+}
 
 
 
