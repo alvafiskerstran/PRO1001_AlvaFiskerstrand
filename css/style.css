@@ -128,15 +128,22 @@ h1 {
 
 /* Three columns (left, middle, right).
    Equal outer columns keep the logo centred.
+   Sticky: the header stays at the top when scrolling.
    z-index keeps the header and its shadow above the page content */
 .site-header {
-    position: relative;
+    position: sticky;
+    top: 0;
     display: grid;
     grid-template-columns: 1fr auto 1fr;
     align-items: center;
     gap: 12px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
     z-index: 20;
+    /* Same paper background as the page, so content does not show through */
+    background-color: var(--color-background);
+    background-image: linear-gradient(rgba(255, 255, 255, 0.80), rgba(255, 255, 255, 0.80)), url("../images/papir.jpg");
+    background-size: cover;
+    background-attachment: fixed;
 }
 
 /* Logo in the middle column */
