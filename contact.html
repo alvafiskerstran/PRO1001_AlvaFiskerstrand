@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Arè Atelier</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- =====================================================
+     HEADER START
+     ===================================================== -->
+
+    <header class="site-header">
+
+        <!-- 1. Hamburger (Left)(mobile/iPad) -->
+        <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">
+            <img src="images/menu.png" alt="">
+            <span class="visually-hidden">Open menu</span>
+        </button>
+
+        <!-- 2. Navigation (PC: left, mobile/iPad: inside hamburger menu) -->
+        <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+
+            <!-- 2a.Search field: only shown inside the mobile menu -->
+            <form class="nav-search" role="search" action="index.html">
+                <label for="search-mobile" class="visually-hidden">Search products</label>
+                <input type="search" id="search-mobile" name="q" placeholder="Search...">
+            </form>
+
+            <ul class="nav-list">
+
+                <li class="has-submenu">
+                    <button class="submenu-toggle" aria-expanded="false">Products</button>
+                    <ul class="submenu">
+                        <li><a href="index.html">All products</a></li>
+                        <li><a href="index.html?type=buy">Buy it</a></li>
+                        <li><a href="index.html?type=make">Make it</a></li>
+                    </ul>
+                </li>
+
+                <li class="has-submenu">
+                    <button class="submenu-toggle" aria-expanded="false">Our story</button>
+                    <ul class="submenu">
+                        <li><a href="#">Our story</a></li>
+                        <li><a href="#">The hands behind our clothes</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="contact.html">Contact us</a></li>
+
+            </ul>
+        </nav>
+
+        <!-- 3. Logo: a link back main page (middle) -->
+        <a href="index.html" class="logo">arè atelier</a>
+
+        <!-- 4. Right side: currency, search, log in, cart -->
+        <div class="header-actions">
+
+            <!-- 4a. Currency -->
+            <div class="currency">
+                <label for="currency-select" class="visually-hidden">Currency</label>
+                <select id="currency-select">
+                    <option value="NOK">NOK kr</option>
+                    <option value="SEK">SEK kr</option>
+                    <option value="EUR">EUR €</option>
+                    <option value="USD">USD $</option>
+                </select>
+            </div>
+
+            <div class="header-icons">
+                <!-- 4b. Search -->
+                <button class="header-icon search-button" aria-expanded="false" aria-controls="header-search">
+                    <img src="images/search.svg" alt="">
+                    <span class="visually-hidden">Search</span>
+                </button>
+
+                <!-- 4c. Log in -->
+                <a href="#" class="header-icon">
+                    <img src="images/login.svg" alt="">
+                    <span class="visually-hidden">Log in</span>
+                </a>
+
+                <!-- 4d.Cart -->
+                <a href="#" class="header-icon">
+                    <img src="images/cart.svg" alt="">
+                    <span class="visually-hidden">Shopping cart</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- 5. Search field for PC: opens when the search icon is clicked -->
+        <form id="header-search" class="header-search" role="search" action="index.html">
+            <label for="search-desktop" class="visually-hidden">Search</label>
+            <input type="search" id="search-desktop" name="q" placeholder="Search...">
+        </form>
+
+    </header>
+
+    <!-- =====================================================
+     HEADER END
+     ===================================================== -->
+
+    <!-- =====================================================
+     CONTACT START
+     ===================================================== -->
+    <main id="main">
+
+    </main>
+    <!-- =====================================================
+     CONTACT END
+     ===================================================== -->
+</body>
+
+</html>
