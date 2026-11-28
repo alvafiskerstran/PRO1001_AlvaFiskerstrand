@@ -110,10 +110,66 @@
      ===================================================== -->
     <main id="main">
 
+        <!-- 1. Contact: heading, intro text and form -->
+        <section class="contact">
+
+            <h1>Need Help?</h1>
+            <p>
+                We're happy to help with anything from sizing to sewing tips.
+                Write to us using the form below, or email us directly at
+                <a href="mailto:contact@areatelier.no">contact@areatelier.no</a>.
+            </p>
+
+            <!-- 1a. Contact form (validated with JavaScript).
+             Labels are hidden visually, but read by screen readers -->
+            <form id="contact-form" class="contact-form" novalidate>
+
+                <!-- Name -->
+                <div class="form-field">
+                    <label for="name" class="visually-hidden">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Name" autocomplete="name" required
+                        aria-describedby="name-error">
+                    <p id="name-error" class="error-message"></p>
+                </div>
+
+                <!-- Phone -->
+                <div class="form-field">
+                    <label for="phone" class="visually-hidden">Phone number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="Phone number" autocomplete="tel" required
+                        aria-describedby="phone-error">
+                    <p id="phone-error" class="error-message"></p>
+                </div>
+
+                <!-- Email -->
+                <div class="form-field">
+                    <label for="email" class="visually-hidden">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Email" autocomplete="email" required
+                        aria-describedby="email-error">
+                    <p id="email-error" class="error-message"></p>
+                </div>
+
+                <!-- Message -->
+                <div class="form-field">
+                    <label for="message" class="visually-hidden">Message</label>
+                    <textarea id="message" name="message" rows="6" placeholder="Message" required
+                        aria-describedby="message-error"></textarea>
+                    <p id="message-error" class="error-message"></p>
+                </div>
+
+                <button type="submit">Send!</button>
+
+                <!-- Success message, read aloud by screen readers -->
+                <p id="form-success" class="form-success" aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
     </main>
     <!-- =====================================================
      CONTACT END
      ===================================================== -->
+    <script src="js/menu.js"></script>
 </body>
 
 </html>
