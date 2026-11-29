@@ -848,8 +848,182 @@ h1 {
 /* =========================================================
    5. PRODUCT PAGE START
    ========================================================= */
+/* ---------- Product page: all screens ---------- */
+
+/* --- Layout: image on top, details under --- */
+.product-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 24px 16px 56px;
+}
+
+/* Image with a thin, even black frame */
+.product-image {
+    width: 100%;
+    height: auto;
+    padding: 2px;
+    background-color: #000000;
+
+}
+
+.product-details h1 {
+    margin: 0 0 8px;
+}
+
+.product-price {
+    font-size: 1.25rem;
+    font-weight: bold;
+    margin: 0 0 16px;
+}
+
+/* --- Buy it / Make it: only one is shown --- */
+.product-make {
+    display: none;
+}
+
+.product-layout.show-make .product-buy {
+    display: none;
+}
+
+.product-layout.show-make .product-make {
+    display: block;
+}
+
+/* --- Size picker: buttons shown as boxes --- */
+.size-picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    border: none;
+    padding: 0;
+    margin: 0 0 16px;
+}
+
+.size-picker legend {
+    width: 100%;
+    margin-bottom: 8px;
+}
+
+/* Hide the round radio button, the label is the box */
+.size-picker input {
+    position: absolute;
+    opacity: 0;
+}
+
+/* Size boxes: same look as the Buy it / Make it buttons */
+.size-picker label {
+    min-width: 56px;
+    padding: 5px 16px;
+    font-size: 1rem;
+    text-align: center;
+    border: 1px solid var(--color-text);
+    color: var(--color-text);
+    background-color: transparent;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+    flex: 1;
+}
+
+/* Selected size: black with white text */
+.size-picker input:checked+label {
+    background-color: var(--color-text);
+    color: var(--color-background);
+}
+
+/* Visible focus for keyboard users */
+.size-picker input:focus-visible+label {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+}
+
+/* --- Add to cart: black button --- */
+.add-to-cart {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--color-text);
+    color: var(--color-background);
+    border: 1px solid var(--color-text);
+}
+
+.cart-message {
+    min-height: 1.5em;
+    margin: 8px 0 16px;
+}
+
+/* --- Details: only the heading shows until the arrow is clicked --- */
+.product-details details {
+    border-top: 1px solid var(--color-text);
+}
+
+.product-details details:last-of-type {
+    border-bottom: 1px solid var(--color-text);
+}
+
+.product-details summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    cursor: pointer;
+    list-style: none;
+}
+
+/* Hide the browser's own triangle (Safari) */
+.product-details summary::-webkit-details-marker {
+    display: none;
+}
+
+/* Thin arrow, same style as the header */
+.product-details summary::after {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-right: 1.5px solid currentColor;
+    border-bottom: 1.5px solid currentColor;
+    transform: rotate(45deg);
+    transition: transform 0.2s ease;
+}
+
+/* Arrow points up when open */
+.product-details details[open] summary::after {
+    transform: rotate(-135deg);
+}
+
+.product-details details p {
+    margin: 0 0 16px;
+}
+
+/* Buy it / Make it buttons at the bottom */
+.type-buttons {
+    margin-top: 32px;
+}
 
 
+/* ---------- Product page: iPad (768px and up) ---------- */
+@media (min-width: 768px) {}
+
+
+/* ---------- Product page: PC (1024px and up) ---------- */
+@media (min-width: 1024px) {
+
+    /* Two columns: image on the left, details on the right */
+    .product-layout {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 48px;
+        align-items: start;
+        padding: 48px 32px 96px;
+    }
+
+    /* Same text size as the Buy it / Make it buttons on PC */
+    .size-picker label {
+        font-size: 1.5rem;
+        min-width: 72px;
+    }
+}
 
 /* =========================================================
    5. PRODUCT PAGE END
