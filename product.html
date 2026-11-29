@@ -108,119 +108,120 @@
     <!-- =====================================================
      PRODUCT START
      ===================================================== -->
-<main id="main">
+    <main id="main">
 
-    <!-- 1. Product: image and details.
+        <!-- 1. Product: image and details.
          Mobile and iPad: image on top. PC: two columns -->
-    <div class="product-layout">
+        <div class="product-layout">
 
-        <!-- 1a. Product image -->
-        <img class="product-image" src="images/elvira-top.webp"
-            alt="A white boat-neck top with a straight line across the shoulders"
-            width="133" height="144">
+            <!-- 1a. Product image -->
+            <img class="product-image" src="images/elvira-top.webp"
+                alt="A white boat-neck top with a straight line across the shoulders" width="133" height="144">
 
-        <!-- 1b. Product details -->
-        <div class="product-details">
+            <!-- 1b. Product details -->
+            <div class="product-details">
 
-            <h1>Elvira Top</h1>
+                <h1>Elvira Top</h1>
 
-            <!-- Buy it: shown first -->
-            <div class="product-option product-buy">
-                <p class="product-price">799 kr</p>
-                <p>A clean white top with a wide boat neckline and a straight line across the shoulders.
-                    Simple, light and easy to style, made to be worn for many seasons.</p>
+                <!-- Buy it: shown first -->
+                <div class="product-option product-buy">
+                    <p class="product-price">799 kr</p>
+                    <p>A clean white top with a wide boat neckline and a straight line across the shoulders.
+                        Simple, light and easy to style, made to be worn for many seasons.</p>
 
-                <fieldset class="size-picker">
-                    <legend>Size</legend>
-                    <input type="radio" id="buy-s" name="size-buy" value="S">
-                    <label for="buy-s">S</label>
-                    <input type="radio" id="buy-m" name="size-buy" value="M">
-                    <label for="buy-m">M</label>
-                    <input type="radio" id="buy-l" name="size-buy" value="L">
-                    <label for="buy-l">L</label>
-                    <input type="radio" id="buy-xl" name="size-buy" value="XL">
-                    <label for="buy-xl">XL</label>
-                </fieldset>
+                    <fieldset class="size-picker">
+                        <legend>Size</legend>
+                        <input type="radio" id="buy-s" name="size-buy" value="S">
+                        <label for="buy-s">S</label>
+                        <input type="radio" id="buy-m" name="size-buy" value="M">
+                        <label for="buy-m">M</label>
+                        <input type="radio" id="buy-l" name="size-buy" value="L">
+                        <label for="buy-l">L</label>
+                        <input type="radio" id="buy-xl" name="size-buy" value="XL">
+                        <label for="buy-xl">XL</label>
+                    </fieldset>
 
-                <button class="add-to-cart">Add to cart</button>
-                <p class="cart-message" aria-live="polite"></p>
+                    <button class="add-to-cart">Add to cart</button>
+                    <p class="cart-message" aria-live="polite"></p>
 
-                <details>
-                    <summary>Materials & care</summary>
-                    <p>100% organic cotton. Machine wash at 30°C, inside out. Hang to dry and iron on low heat.</p>
-                </details>
+                    <details>
+                        <summary>Materials & care</summary>
+                        <p>100% organic cotton. Machine wash at 30°C, inside out. Hang to dry and iron on low heat.</p>
+                    </details>
 
-                <details>
-                    <summary>Size & fit</summary>
-                    <p>Relaxed fit with a slightly cropped length. The model is 172 cm and wears size S.
-                        If you are between sizes, we recommend choosing the smaller size.</p>
-                </details>
+                    <details>
+                        <summary>Size & fit</summary>
+                        <p>Relaxed fit with a slightly cropped length. The model is 172 cm and wears size S.
+                            If you are between sizes, we recommend choosing the smaller size.</p>
+                    </details>
 
-                <details>
-                    <summary>Made by</summary>
-                    <p>Sewn by Ana and her team in a small studio in Porto, Portugal. Every top is cut and
-                        finished by hand, in small batches, to avoid waste.</p>
-                </details>
+                    <details>
+                        <summary>Made by</summary>
+                        <p>Sewn by Ana and her team in a small studio in Porto, Portugal. Every top is cut and
+                            finished by hand, in small batches, to avoid waste.</p>
+                    </details>
 
-                <details>
-                    <summary>Shipping & returns</summary>
-                    <p>Free shipping in Norway on orders over 1000 kr. Delivered in 3–5 working days.
-                        Free returns within 30 days.</p>
-                </details>
+                    <details>
+                        <summary>Shipping & returns</summary>
+                        <p>Free shipping in Norway on orders over 1000 kr. Delivered in 3–5 working days.
+                            Free returns within 30 days.</p>
+                    </details>
+                </div>
+
+                <!-- Make it: shown when "Make it" is selected -->
+                <div class="product-option product-make">
+                    <p class="product-price">100 kr</p>
+                    <p>Make your own Elvira Top. A simple pattern for beginners, with step-by-step instructions.</p>
+
+                    <fieldset class="size-picker">
+                        <legend>Pattern size</legend>
+                        <input type="radio" id="make-s" name="size-make" value="S">
+                        <label for="make-s">S</label>
+                        <input type="radio" id="make-m" name="size-make" value="M">
+                        <label for="make-m">M</label>
+                        <input type="radio" id="make-l" name="size-make" value="L">
+                        <label for="make-l">L</label>
+                        <input type="radio" id="make-xl" name="size-make" value="XL">
+                        <label for="make-xl">XL</label>
+                    </fieldset>
+
+                    <button class="add-to-cart">Add pattern to cart</button>
+                    <p class="cart-message" aria-live="polite"></p>
+
+                    <details>
+                        <summary>What's included</summary>
+                        <p>A printable PDF pattern in sizes S-XL, and step-by-step sewing instructions with
+                            illustrations.</p>
+                    </details>
+
+                    <details>
+                        <summary>Level & time</summary>
+                        <p>Beginner. Approx. 4 hours.</p>
+                    </details>
+
+                    <details>
+                        <summary>Fabric needed</summary>
+                        <p>1.5 m of light woven fabric, such as cotton poplin or linen, 140 cm wide.
+                            You will also need matching thread.</p>
+                    </details>
+                </div>
+
+                <!-- 1c. Buy it / Make it: same style as on the products page -->
+                <div class="hero-buttons type-buttons">
+                    <button data-type="buy" aria-pressed="true">Buy it</button>
+                    <button data-type="make" aria-pressed="false">Make it</button>
+                </div>
+
             </div>
-
-            <!-- Make it: shown when "Make it" is selected -->
-            <div class="product-option product-make">
-                <p class="product-price">100 kr</p>
-                <p>Make your own Elvira Top. A simple pattern for beginners, with step-by-step instructions.</p>
-
-                <fieldset class="size-picker">
-                    <legend>Pattern size</legend>
-                    <input type="radio" id="make-s" name="size-make" value="S">
-                    <label for="make-s">S</label>
-                    <input type="radio" id="make-m" name="size-make" value="M">
-                    <label for="make-m">M</label>
-                    <input type="radio" id="make-l" name="size-make" value="L">
-                    <label for="make-l">L</label>
-                    <input type="radio" id="make-xl" name="size-make" value="XL">
-                    <label for="make-xl">XL</label>
-                </fieldset>
-
-                <button class="add-to-cart">Add pattern to cart</button>
-                <p class="cart-message" aria-live="polite"></p>
-
-                <details>
-                    <summary>What's included</summary>
-                    <p>A printable PDF pattern in sizes S-XL, and step-by-step sewing instructions with illustrations.</p>
-                </details>
-
-                <details>
-                    <summary>Level & time</summary>
-                    <p>Beginner. Approx. 4 hours.</p>
-                </details>
-
-                <details>
-                    <summary>Fabric needed</summary>
-                    <p>1.5 m of light woven fabric, such as cotton poplin or linen, 140 cm wide.
-                        You will also need matching thread.</p>
-                </details>
-            </div>
-
-            <!-- 1c. Buy it / Make it: same style as on the products page -->
-            <div class="hero-buttons type-buttons">
-                <button data-type="buy" aria-pressed="true">Buy it</button>
-                <button data-type="make" aria-pressed="false">Make it</button>
-            </div>
-
         </div>
-    </div>
 
-</main>
-        <!-- =====================================================
+    </main>
+    <!-- =====================================================
      PRODUCT END
      ===================================================== -->
 
-        <script src="js/menu.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/product.js"></script>
 </body>
 
 </html>
