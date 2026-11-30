@@ -12,6 +12,22 @@ menuToggle.addEventListener("click", () => {
     menuLabel.textContent = isOpen ? "Close menu" : "Open menu";
 });
 
+// Close the mobile menu
+function closeMenu() {
+    mainNav.classList.remove("is-open");
+    menuToggle.setAttribute("aria-expanded", false);
+    menuLabel.textContent = "Open menu";
+}
+
+// Close the mobile menu when clicking outside the menu and the hamburger
+document.addEventListener("click", (event) => {
+    const clickedInside = event.target.closest(".main-nav, .menu-toggle");
+
+    if (!clickedInside && mainNav.classList.contains("is-open")) {
+        closeMenu();
+    }
+});
+
 // Close the menu with the Escape key (keyboard users)
 document.addEventListener("keydown", (event) => {
     if (event.key === "Escape" && mainNav.classList.contains("is-open")) {
