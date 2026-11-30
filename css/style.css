@@ -1026,27 +1026,126 @@ h1 {
 }
 
 /* =========================================================
-   5. PRODUCT PAGE END
-   ========================================================= */
-
-
-/* =========================================================
-   6. CONTACT PAGE START
-   ========================================================= */
-
-
-
-/* =========================================================
-   6. CONTACT PAGE END
-   ========================================================= */
-
-
-/* =========================================================
    7. FOOTER START
    ========================================================= */
+/* ---------- Footer: all screens ---------- */
+
+/* Black footer with white text */
+.site-footer {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+.footer-columns {
+    display: grid;
+}
+
+/* Headings: Copperplate, capital letters */
+.footer-heading {
+    font-family: var(--font-heading);
+    font-weight: bold;
+    text-transform: uppercase;
+    margin: 0 0 8px;
+}
+
+/* Links under each other */
+.site-footer ul {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+/* Underline on hover, so the links look clickable */
+.site-footer a:hover {
+    text-decoration: underline;
+}
+
+/* White focus outline on the black background */
+.site-footer :focus-visible {
+    outline-color: #ffffff;
+}
+
+.footer-copy {
+    text-align: right;
+}
 
 
+/* ---------- Footer: iPhone (default, under 768px) ---------- */
 
+.site-footer {
+    font-size: 0.75rem;
+    padding: 32px 19px 24px;
+}
+
+/* Two columns:
+   left: Customer service, with About under
+   right: Follow us */
+.footer-columns {
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.footer-service {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.footer-about {
+    grid-column: 1;
+    grid-row: 2;
+}
+
+.footer-social {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.footer-heading {
+    font-size: 1rem;
+}
+
+.footer-copy {
+    margin: 32px 0 0;
+}
+
+
+/* ---------- Footer: iPad (768px and up) ---------- */
+@media (min-width: 768px) {
+
+}
+
+
+/* ---------- Footer: PC (1024px and up) ---------- */
+@media (min-width: 1024px) {
+
+    .site-footer {
+        font-size: 1rem;
+        padding: 60px 60px 32px;
+    }
+
+    /* Three columns side by side */
+    .footer-columns {
+        grid-template-columns: repeat(3, auto);
+        justify-content: start;
+        column-gap: 120px;
+    }
+
+    /* Let the columns fall into place one after another again */
+    .footer-service,
+    .footer-about,
+    .footer-social {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    .footer-heading {
+        font-size: 1.5rem;
+    }
+
+    .footer-copy {
+        margin-top: 48px;
+    }
+}
 /* =========================================================
    7. FOOTER END
    ========================================================= */
