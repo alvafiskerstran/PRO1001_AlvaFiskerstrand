@@ -727,123 +727,6 @@ h1 {
 /* =========================================================
    4. PRODUCTS PAGE END
    ========================================================= */
-/* ---------- Contact: all screens ---------- */
-
-/* --- Heading and intro text, centred on the page --- */
-.contact {
-    max-width: 700px;
-    margin: 0 auto;
-    padding: 32px 16px 56px;
-}
-
-.contact h1,
-.contact>p {
-    text-align: center;
-}
-
-.contact h1 {
-    margin: 0 0 16px;
-}
-
-.contact>p {
-    margin: 0 0 32px;
-}
-
-/* Underlined email link, so it looks clickable */
-.contact a {
-    text-decoration: underline;
-}
-
-/* --- Form: two columns ---
-   Row 1: name and phone side by side
-   Row 2: email over the full width
-   Row 3: message over the full width
-   Row 4: send button */
-.contact-form {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 16px;
-}
-
-/* Email, message, button and success message use the full width */
-.contact-form .full-width,
-.contact-form button,
-.form-success {
-    grid-column: 1 / -1;
-}
-
-/* Fields: transparent with a black border */
-.contact-form input,
-.contact-form textarea {
-    width: 100%;
-    font: inherit;
-    padding: 12px;
-    border: 1px solid var(--color-text);
-    background-color: transparent;
-    color: var(--color-text);
-}
-
-/* Darker placeholder text, easier to read (contrast) */
-.contact-form ::placeholder {
-    color: #555555;
-}
-
-/* The message field can only be resized up and down */
-.contact-form textarea {
-    resize: vertical;
-}
-
-/* Red border on fields with an error (JavaScript adds aria-invalid) */
-.contact-form [aria-invalid="true"] {
-    border-color: #b00020;
-}
-
-/* Error message under each field */
-.error-message {
-    margin: 4px 0 0;
-    font-size: 0.875rem;
-    color: #b00020;
-}
-
-/* Send button: same black style as the selected Buy it / Make it button */
-.contact-form button {
-    justify-self: center;
-    font-size: 1rem;
-    padding: 5px 30px;
-    min-width: 120px;
-    border: 1px solid var(--color-text);
-    background-color: var(--color-text);
-    color: var(--color-background);
-}
-
-/* Success message after the form is sent */
-.form-success {
-    margin: 0;
-    text-align: center;
-    font-weight: bold;
-}
-
-/* ---------- Contact: iPad (768px and up) ---------- */
-@media (min-width: 768px) {
-
-    .contact {
-        padding: 48px 32px 72px;
-    }
-}
-
-/* ---------- Contact: PC (1024px and up) ---------- */
-@media (min-width: 1024px) {
-
-    .contact {
-        padding: 64px 32px 96px;
-    }
-
-    /* Same size as the Buy it / Make it buttons on PC */
-    .contact-form button {
-        font-size: 1.5rem;
-        min-width: 180px;
-    }
-}
 
 /* =========================================================
    5. PRODUCT PAGE START
@@ -1024,6 +907,130 @@ h1 {
         min-width: 72px;
     }
 }
+
+/* =========================================================
+   6. CONTACT START
+   ========================================================= */
+/* ---------- Contact: all screens ---------- */
+
+/* --- Heading and intro text, centred on the page --- */
+.contact {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 32px 16px 56px;
+}
+
+.contact h1,
+.contact>p {
+    text-align: center;
+}
+
+.contact h1 {
+    margin: 0 0 16px;
+}
+
+.contact>p {
+    margin: 0 0 32px;
+}
+
+/* Underlined email link, so it looks clickable */
+.contact a {
+    text-decoration: underline;
+}
+
+/* --- Form: two columns ---
+   Row 1: name and phone side by side
+   Row 2: email over the full width
+   Row 3: message over the full width
+   Row 4: send button */
+.contact-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+/* Email, message, button and success message use the full width */
+.contact-form .full-width,
+.contact-form button,
+.form-success {
+    grid-column: 1 / -1;
+}
+
+/* Fields: transparent with a black border */
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    font: inherit;
+    padding: 12px;
+    border: 1px solid var(--color-text);
+    background-color: transparent;
+    color: var(--color-text);
+}
+
+/* Darker placeholder text, easier to read (contrast) */
+.contact-form ::placeholder {
+    color: #555555;
+}
+
+/* The message field can only be resized up and down */
+.contact-form textarea {
+    resize: vertical;
+}
+
+/* Red border on fields with an error (JavaScript adds aria-invalid) */
+.contact-form [aria-invalid="true"] {
+    border-color: #b00020;
+}
+
+/* Error message under each field */
+.error-message {
+    margin: 4px 0 0;
+    font-size: 0.875rem;
+    color: #b00020;
+}
+
+/* Send button: same black style as the selected Buy it / Make it button */
+.contact-form button {
+    justify-self: center;
+    font-size: 1rem;
+    padding: 5px 30px;
+    min-width: 120px;
+    border: 1px solid var(--color-text);
+    background-color: var(--color-text);
+    color: var(--color-background);
+}
+
+/* Success message after the form is sent */
+.form-success {
+    margin: 0;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* ---------- Contact: iPad (768px and up) ---------- */
+@media (min-width: 768px) {
+
+    .contact {
+        padding: 48px 32px 72px;
+    }
+}
+
+/* ---------- Contact: PC (1024px and up) ---------- */
+@media (min-width: 1024px) {
+
+    .contact {
+        padding: 64px 32px 96px;
+    }
+
+    /* Same size as the Buy it / Make it buttons on PC */
+    .contact-form button {
+        font-size: 1.5rem;
+        min-width: 180px;
+    }
+}
+/* =========================================================
+   6. CONTACT END
+   ========================================================= */
 
 /* =========================================================
    7. FOOTER START
