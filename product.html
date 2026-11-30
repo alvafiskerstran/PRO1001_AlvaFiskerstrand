@@ -123,9 +123,12 @@
 
                 <h1>Elvira Top</h1>
 
+                <!-- Currency status: loading, result or error message -->
+                <p id="currency-status" class="currency-status" aria-live="polite"></p>
+
                 <!-- Buy it: shown first -->
                 <div class="product-option product-buy">
-                    <p class="product-price">799 kr</p>
+                    <p class="product-price price-buy" data-nok="799">799 kr</p>
                     <p>A clean white top with a wide boat neckline and a straight line across the shoulders.
                         Simple, light and easy to style, made to be worn for many seasons.</p>
 
@@ -170,7 +173,7 @@
 
                 <!-- Make it: shown when "Make it" is selected -->
                 <div class="product-option product-make">
-                    <p class="product-price">100 kr</p>
+                    <p class="product-price price-make" data-nok="100" data-label="Pattern: ">Pattern: 100 kr</p>
                     <p>Make your own Elvira Top. A simple pattern for beginners, with step-by-step instructions.</p>
 
                     <fieldset class="size-picker">

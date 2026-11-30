@@ -153,7 +153,10 @@
 
             </div>
 
-            <!-- 2c. Product cards -->
+            <!-- 2c. Currency status: loading, result or error message -->
+            <p id="currency-status" class="currency-status" aria-live="polite"></p>
+
+            <!-- 2d. Product cards -->
             <ul id="product-grid" class="product-grid">
 
                 <!-- Card 1 -->
@@ -168,13 +171,13 @@
 
                     <!-- Shown when "Buy it" is selected -->
                     <div class="card-info card-buy">
-                        <p class="card-price">799 kr</p>
+                        <p class="card-price" data-nok="799">799 kr</p>
                         <p class="card-sub">Sewn by Ana and her team in Portugal</p>
                     </div>
 
                     <!-- Shown when "Make it" is selected -->
                     <div class="card-info card-make">
-                        <p class="card-price">Pattern: 100 kr</p>
+                        <p class="card-price" data-nok="100" data-label="Pattern: ">Pattern: 100 kr</p>
                         <p class="card-sub">Level: Beginner</p>
                         <p class="card-sub">Approx. 4 hours</p>
                     </div>
@@ -190,12 +193,12 @@
                     </h3>
 
                     <div class="card-info card-buy">
-                        <p class="card-price">899 kr</p>
+                        <p class="card-price" data-nok="899">899 kr</p>
                         <p class="card-sub">Sewn by Ana and her team in Portugal</p>
                     </div>
 
                     <div class="card-info card-make">
-                        <p class="card-price">Pattern: 125 kr</p>
+                        <p class="card-price" data-nok="125" data-label="Pattern: ">Pattern: 125 kr</p>
                         <p class="card-sub">Level: Intermediate</p>
                         <p class="card-sub">Approx. 6 hours</p>
                     </div>
@@ -212,12 +215,12 @@
                     </h3>
 
                     <div class="card-info card-buy">
-                        <p class="card-price">899 kr</p>
+                        <p class="card-price" data-nok="899">899 kr</p>
                         <p class="card-sub">Sewn by Ana and her team in Portugal</p>
                     </div>
 
                     <div class="card-info card-make">
-                        <p class="card-price">Pattern: 125 kr</p>
+                        <p class="card-price" data-nok="125" data-label="Pattern: ">Pattern: 125 kr</p>
                         <p class="card-sub">Level: Intermediate</p>
                         <p class="card-sub">Approx. 8 hours</p>
                     </div>
@@ -234,12 +237,12 @@
                     </h3>
 
                     <div class="card-info card-buy">
-                        <p class="card-price">899 kr</p>
+                        <p class="card-price" data-nok="899">899 kr</p>
                         <p class="card-sub">Sewn by Ana and her team in Portugal</p>
                     </div>
 
                     <div class="card-info card-make">
-                        <p class="card-price">Pattern: 125 kr</p>
+                        <p class="card-price" data-nok="125" data-label="Pattern: ">Pattern: 125 kr</p>
                         <p class="card-sub">Level: Intermediate</p>
                         <p class="card-sub">Approx. 9 hours</p>
                     </div>
@@ -256,13 +259,13 @@
 
                     <!-- Shown when "Buy it" is selected -->
                     <div class="card-info card-buy">
-                        <p class="card-price">799 kr</p>
+                        <p class="card-price" data-nok="799">799 kr</p>
                         <p class="card-sub">Sewn by Ana and her team in Portugal</p>
                     </div>
 
                     <!-- Shown when "Make it" is selected -->
                     <div class="card-info card-make">
-                        <p class="card-price">Pattern: 100 kr</p>
+                        <p class="card-price" data-nok="100" data-label="Pattern: ">Pattern: 100 kr</p>
                         <p class="card-sub">Level: Beginner</p>
                         <p class="card-sub">Approx. 5 hours</p>
                     </div>
@@ -280,13 +283,13 @@
 
                     <!-- Shown when "Buy it" is selected -->
                     <div class="card-info card-buy">
-                        <p class="card-price">999 kr</p>
+                        <p class="card-price" data-nok="999">999 kr</p>
                         <p class="card-sub">Sewn by Ana and her team in Portugal</p>
                     </div>
 
                     <!-- Shown when "Make it" is selected -->
                     <div class="card-info card-make">
-                        <p class="card-price">Pattern: 150 kr</p>
+                        <p class="card-price" data-nok="150" data-label="Pattern: ">Pattern: 150 kr</p>
                         <p class="card-sub">Level: Advanced</p>
                         <p class="card-sub">Approx. 10 hours</p>
                     </div>
@@ -304,20 +307,20 @@
 
                     <!-- Shown when "Buy it" is selected -->
                     <div class="card-info card-buy">
-                        <p class="card-price">799 kr</p>
+                        <p class="card-price" data-nok="799">799 kr</p>
                         <p class="card-sub">Sewn by Ana and her team in Portugal</p>
                     </div>
 
                     <!-- Shown when "Make it" is selected -->
                     <div class="card-info card-make">
-                        <p class="card-price">Pattern: 100 kr</p>
+                        <p class="card-price" data-nok="100" data-label="Pattern: ">Pattern: 100 kr</p>
                         <p class="card-sub">Level: Beginner</p>
                         <p class="card-sub">Approx. 5 hours</p>
                     </div>
                 </li>
 
                 <!-- Card 8 -->
-                <li class="card" data-category="pants" data-price="999" data-pattern-price="10">
+                <li class="card" data-category="pants" data-price="999" data-pattern-price="150">
                     <img class="card-image" src="images/thea-trousers.webp"
                         alt="Model wearing grey wool trousers with wide legs and a tie waist" width="133" height="144"
                         loading="lazy">
@@ -328,13 +331,13 @@
 
                     <!-- Shown when "Buy it" is selected -->
                     <div class="card-info card-buy">
-                        <p class="card-price">999 kr</p>
+                        <p class="card-price" data-nok="999">999 kr</p>
                         <p class="card-sub">Sewn by Ana and her team in Portugal</p>
                     </div>
 
                     <!-- Shown when "Make it" is selected -->
                     <div class="card-info card-make">
-                        <p class="card-price">Pattern: 150 kr</p>
+                        <p class="card-price" data-nok="150" data-label="Pattern: ">Pattern: 150 kr</p>
                         <p class="card-sub">Level: Advanced</p>
                         <p class="card-sub">Approx. 9 hours</p>
                     </div>
