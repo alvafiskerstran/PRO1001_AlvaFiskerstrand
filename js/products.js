@@ -29,6 +29,21 @@ const sortSelect = document.getElementById("sort-select");
 // All cards, in the order they have in the HTML ("Recommended" order)
 const cards = Array.from(productGrid.querySelectorAll(".card"));
 
+// The whole card is clickable: go to the product page.
+// The title link is kept, so keyboard and screen reader users can still use it
+cards.forEach((card) => {
+    const link = card.querySelector(".card-title a");
+
+    card.addEventListener("click", (event) => {
+        // If the title link itself was clicked, let it work as normal
+        if (event.target.closest("a")) {
+            return;
+        }
+
+        window.location.href = link.href;
+    });
+});
+
 // Show the right cards, in the right order
 function updateCards() {
     const category = categorySelect.value;

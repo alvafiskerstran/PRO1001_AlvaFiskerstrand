@@ -581,6 +581,7 @@ h1 {
 /* The card is the reference point for the title in the corner */
 .card {
     position: relative;
+    cursor: pointer;
 }
 
 /* Black box behind the image: 168 x 245 px (from the design),
@@ -1109,9 +1110,7 @@ h1 {
 
 
 /* ---------- Footer: iPad (768px and up) ---------- */
-@media (min-width: 768px) {
-
-}
+@media (min-width: 768px) {}
 
 
 /* ---------- Footer: PC (1024px and up) ---------- */
@@ -1145,6 +1144,7 @@ h1 {
         margin-top: 48px;
     }
 }
+
 /* =========================================================
    7. FOOTER END
    ========================================================= */
