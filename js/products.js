@@ -13,6 +13,14 @@ function showType(type) {
     // CSS shows the "Make it" information when the grid has this class
     productGrid.classList.toggle("show-make", type === "make");
     updateCards();
+
+    // Add the chosen type to the links on the cards,
+    // so the product page opens with the same choice
+    document.querySelectorAll(".card-title a").forEach((link) => {
+        const url = new URL(link.href);
+        url.searchParams.set("type", type);
+        link.href = url.href;
+    });
 }
 
 // Run showType when one of the buttons is clicked

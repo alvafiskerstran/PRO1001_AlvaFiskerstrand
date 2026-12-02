@@ -35,3 +35,12 @@ cartButtons.forEach((button) => {
         message.textContent = `Size ${selectedSize.value} added to cart.`;
     });
 });
+
+// The products page links to product.html?id=1&type=make.
+// Read the type from the address and show the right information
+const params = new URLSearchParams(window.location.search);
+const typeFromUrl = params.get("type");
+
+if (typeFromUrl === "buy" || typeFromUrl === "make") {
+    showType(typeFromUrl);
+}
