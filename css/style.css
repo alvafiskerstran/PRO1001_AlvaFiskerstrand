@@ -143,6 +143,7 @@ h1 {
     background-image: linear-gradient(rgba(255, 255, 255, 0.80), rgba(255, 255, 255, 0.80)), url("../images/papir.jpg");
     background-size: cover;
     background-attachment: fixed;
+    border-bottom: 1px solid var(--color-text);
 }
 
 /* Logo in the middle column */
@@ -1031,6 +1032,7 @@ h1 {
         min-width: 180px;
     }
 }
+
 /* =========================================================
    6. CONTACT END
    ========================================================= */
