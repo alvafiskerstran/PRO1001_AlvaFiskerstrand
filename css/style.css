@@ -98,6 +98,7 @@ input:focus-visible {
 h1 {
     font-size: 1.5rem;
     font-family: var(--font-heading);
+    font-weight: 300;
 }
 
 /* ---------- Typography: iPad (768px and up) ---------- */
