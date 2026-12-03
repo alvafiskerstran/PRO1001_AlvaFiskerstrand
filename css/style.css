@@ -256,7 +256,7 @@ h1 {
 
 .menu-toggle img {
     width: 32px;
-    height: 32px;
+    height: auto;
 }
 
 .header-icon img {
@@ -392,7 +392,7 @@ h1 {
 
     .menu-toggle img {
         width: 40px;
-        height: 40px;
+        height: auto;
     }
 }
 
