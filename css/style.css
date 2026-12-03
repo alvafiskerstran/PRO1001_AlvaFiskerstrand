@@ -94,6 +94,15 @@ input:focus-visible {
     outline-offset: 3px;
 }
 
+/* Currency status message: centred, in italics, with space around */
+.currency-status {
+    text-align: center;
+    font-style: italic;
+    margin: 16px 0 0;
+    padding: 0 16px;
+    font-size: 0.75rem;
+}
+
 /* ---------- Typography: iPhone (default) ---------- */
 h1 {
     font-size: 1.5rem;
@@ -106,6 +115,9 @@ h1 {
     h1 {
         font-size: 2rem;
     }
+     .currency-status {
+        font-size: 1rem;
+    }
 }
 
 /* ---------- Typography: PC (1024px and up) ---------- */
@@ -115,19 +127,9 @@ h1 {
     }
 }
 
-/* Currency status message: centred, in italics, with space around */
-.currency-status {
-    text-align: center;
-    font-style: italic;
-    margin: 16px 0 0;
-    padding: 0 16px;
-    Font-size: 0.75rem;
-}
-
 /* =========================================================
    2. BASE STYLES END
    ========================================================= */
-
 
 /* =========================================================
    3. HEADER START
