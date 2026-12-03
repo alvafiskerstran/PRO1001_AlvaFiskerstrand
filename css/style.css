@@ -115,6 +115,15 @@ h1 {
     }
 }
 
+/* Currency status message: centred, in italics, with space around */
+.currency-status {
+    text-align: center;
+    font-style: italic;
+    margin: 16px 0 0;
+    padding: 0 16px;
+    Font-size: 0.75rem;
+}
+
 /* =========================================================
    2. BASE STYLES END
    ========================================================= */
@@ -886,6 +895,12 @@ h1 {
 /* Buy it / Make it buttons at the bottom */
 .type-buttons {
     margin-top: 32px;
+}
+
+/* Currency status on the product page: aligned left with the rest of the text */
+.product-details .currency-status {
+    text-align: left;
+    padding: 0;
 }
 
 
