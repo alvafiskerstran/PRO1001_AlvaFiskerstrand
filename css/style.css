@@ -103,6 +103,20 @@ input:focus-visible {
     font-size: 0.75rem;
 }
 
+/* Skip link: hidden until it gets keyboard focus */
+.skip-link {
+    position: absolute;
+    left: -9999px;
+}
+
+.skip-link:focus {
+    left: 16px;
+    top: 16px;
+    padding: 8px 12px;
+    background-color: var(--color-background);
+    z-index: 100;
+}
+
 /* ---------- Typography: iPhone (default) ---------- */
 h1 {
     font-size: 1.5rem;
@@ -115,7 +129,8 @@ h1 {
     h1 {
         font-size: 2rem;
     }
-     .currency-status {
+
+    .currency-status {
         font-size: 1rem;
     }
 }
