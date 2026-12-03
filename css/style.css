@@ -43,10 +43,6 @@ body {
     color: var(--color-text);
     background-color: var(--color-background);
     line-height: 1.5;
-    /* Paper texture on the whole page, white layer makes it look transparent */
-    background-image: linear-gradient(rgba(255, 255, 255, 0.80), rgba(255, 255, 255, 0.80)), url("../images/papir.jpg");
-    background-size: cover;
-    background-attachment: fixed;
 }
 
 img {
@@ -165,12 +161,6 @@ h1 {
     gap: 12px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
     z-index: 20;
-    /* Same paper background as the page, so content does not show through */
-    background-color: var(--color-background);
-    background-image: linear-gradient(rgba(255, 255, 255, 0.80), rgba(255, 255, 255, 0.80)), url("../images/papir.jpg");
-    background-size: cover;
-    background-attachment: fixed;
-    border-bottom: 1px solid var(--color-text);
 }
 
 /* Logo in the middle column */
@@ -440,7 +430,7 @@ h1 {
     .search-button {
         display: flex;
     }
-    
+
     /* Menu items side by side.
        The space shrinks on smaller screens instead of the text breaking */
     .nav-list {
