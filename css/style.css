@@ -780,6 +780,19 @@ h1 {
     display: none;
 }
 
+/* Only one price is shown: Buy it first, Make it when selected */
+.price-make {
+    display: none;
+}
+
+.product-layout.show-make .price-buy {
+    display: none;
+}
+
+.product-layout.show-make .price-make {
+    display: block;
+}
+
 .product-layout.show-make .product-buy {
     display: none;
 }
