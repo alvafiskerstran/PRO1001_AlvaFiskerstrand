@@ -1111,7 +1111,7 @@ h1 {
 .site-footer ul {
     display: flex;
     flex-direction: column;
-    gap: 4px;
+    gap: 8px;
 }
 
 /* Underline on hover, so the links look clickable */
@@ -1126,6 +1126,13 @@ h1 {
 
 .footer-copy {
     text-align: right;
+}
+
+/* Larger touch area for the footer links (at least 24 px high) */
+.site-footer a {
+    display: inline-block;
+    min-height: 24px;
+    padding: 4px 0;
 }
 
 
