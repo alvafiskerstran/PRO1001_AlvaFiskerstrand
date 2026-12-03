@@ -21,6 +21,26 @@ typeButtons.forEach((button) => {
     });
 });
 
+// Shopping cart (object-oriented): keeps track of the items added on this page
+class Cart {
+    constructor() {
+        this.items = [];
+    }
+
+    // Add one item to the cart
+    add(name, type, size) {
+        this.items.push({ name, type, size });
+    }
+
+    // Number of items in the cart
+    get count() {
+        return this.items.length;
+    }
+}
+
+const cart = new Cart();
+const productName = document.querySelector(".product-details h1").textContent;
+
 // Add to cart: a size must be chosen first
 const cartButtons = document.querySelectorAll(".add-to-cart");
 
@@ -36,7 +56,12 @@ cartButtons.forEach((button) => {
             return;
         }
 
-        message.textContent = `Size ${selectedSize.value} added to cart.`;
+        // "Make it" adds the pattern, "Buy it" adds the finished product
+        const type = option.classList.contains("product-make") ? "pattern" : "product";
+        cart.add(productName, type, selectedSize.value);
+
+        const itemWord = cart.count === 1 ? "item" : "items";
+        message.textContent = `Size ${selectedSize.value} added to cart. ${cart.count} ${itemWord} in cart.`;
     });
 });
 
