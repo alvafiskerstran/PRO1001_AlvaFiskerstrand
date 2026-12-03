@@ -31,14 +31,12 @@ document.addEventListener("click", (event) => {
 // Close the menu with the Escape key (keyboard users)
 document.addEventListener("keydown", (event) => {
     if (event.key === "Escape" && mainNav.classList.contains("is-open")) {
-        mainNav.classList.remove("is-open");
-        menuToggle.setAttribute("aria-expanded", false);
-        menuLabel.textContent = "Open menu";
+        closeMenu();
         menuToggle.focus();
     }
 });
 
-/// Dropdowns: Shop, Our story and the desktop search
+// Dropdowns: Products, Our story and the desktop search
 const submenuToggles = document.querySelectorAll(".submenu-toggle");
 const searchButton = document.querySelector(".search-button");
 const headerSearch = document.getElementById("header-search");
@@ -55,7 +53,7 @@ function closeDropdowns() {
     searchButton.setAttribute("aria-expanded", false);
 }
 
-// Shop and Our story
+// Products and Our story
 submenuToggles.forEach((button) => {
     button.addEventListener("click", () => {
         const menuItem = button.parentElement;
