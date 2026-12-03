@@ -440,11 +440,18 @@ h1 {
     .search-button {
         display: flex;
     }
-
-    /* Menu items side by side */
+    
+    /* Menu items side by side.
+       The space shrinks on smaller screens instead of the text breaking */
     .nav-list {
         display: flex;
-        gap: 80px;
+        gap: clamp(24px, 4vw, 80px);
+    }
+
+    /* Keep "Our story" and "Contact us" on one line */
+    .nav-list>li>a,
+    .nav-list>li>.submenu-toggle {
+        white-space: nowrap;
     }
 
     /* Submenus are positioned under their menu item */
