@@ -941,7 +941,7 @@ h1 {
     gap: 12px;
     min-height: 24px;
     margin: 8px 16px 0;
-    padding: 10px 10px;
+    padding: 10px 0px;
 }
 
 /* Thin arrow pointing left */
