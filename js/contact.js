@@ -13,13 +13,13 @@ const fields = [
         input: document.getElementById("phone"),
         // Digits and spaces, 8–15 characters, may start with +
         isValid: (value) => /^\+?[0-9 ]{8,15}$/.test(value),
-        message: "Please enter a valid phone number"
+        message: "Please enter a valid phone number, for example 912 34 567."
     },
     {
         input: document.getElementById("email"),
         // Something, then @, then something, then a dot, then something
         isValid: (value) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value),
-        message: "Please enter a valid email address"
+        message: "Please enter a valid email address, for example name@example.com."
     },
     {
         input: document.getElementById("message"),
