@@ -7,6 +7,10 @@ function showType(type) {
         button.setAttribute("aria-pressed", button.dataset.type === type);
     });
 
+    // The back link opens the products page with the same choice
+    const backLink = document.querySelector(".back-link");
+    backLink.href = `index.html?type=${type}`;
+
     // CSS shows the "Make it" content when the layout has this class
     productLayout.classList.toggle("show-make", type === "make");
 }

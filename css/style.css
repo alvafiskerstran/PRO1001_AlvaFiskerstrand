@@ -769,7 +769,7 @@ h1 {
     gap: 24px;
     max-width: 1100px;
     margin: 0 auto;
-    padding: 24px 16px 56px;
+    padding: 4px 16px 56px;
 }
 
 /* Image with a thin, even black frame */
@@ -932,6 +932,29 @@ h1 {
     padding: 0;
 }
 
+/* Back link with a thin arrow, same style as the other arrows on the site */
+.back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 24px;
+    margin: 8px 16px 0;
+    padding: 10px 10px;
+}
+
+/* Thin arrow pointing left */
+.back-link::before {
+    content: "";
+    width: 6px;
+    height: 6px;
+    border-left: 1.5px solid currentColor;
+    border-bottom: 1.5px solid currentColor;
+    transform: rotate(45deg);
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
 
 /* ---------- Product page: iPad (768px and up) ---------- */
 @media (min-width: 768px) {}
@@ -946,13 +969,17 @@ h1 {
         grid-template-columns: 1fr 1fr;
         gap: 48px;
         align-items: start;
-        padding: 48px 32px 96px;
+        padding: 8px 32px 96px;
     }
 
     /* Same text size as the Buy it / Make it buttons on PC */
     .size-picker label {
         font-size: 1.5rem;
         min-width: 72px;
+    }
+
+    .back-link {
+        margin: 16px 0 0 32px;
     }
 }
 
