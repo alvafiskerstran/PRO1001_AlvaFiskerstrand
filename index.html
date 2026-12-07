@@ -29,7 +29,7 @@
         <!-- 2. Navigation (PC: left, mobile/iPad: inside hamburger menu) -->
         <nav id="main-nav" class="main-nav" aria-label="Main navigation">
 
-            <!-- 2a.Search field: only shown inside the mobile menu -->
+            <!-- 2a. Search field: only shown inside the mobile menu -->
             <form class="nav-search" role="search" action="index.html">
                 <label for="search-mobile" class="visually-hidden">Search products</label>
                 <input type="search" id="search-mobile" name="q" placeholder="Search...">
@@ -89,7 +89,7 @@
                     <span class="visually-hidden">Log in</span>
                 </a>
 
-                <!-- 4d.Cart -->
+                <!-- 4d. Cart -->
                 <a href="#" class="header-icon">
                     <img src="images/cart.svg" alt="">
                     <span class="visually-hidden">Shopping cart</span>
@@ -128,7 +128,7 @@
         <!-- 2. Products: toolbar with filters and the product cards -->
         <section class="products">
 
-            <!-- 2a.Heading for screen readers (hidden visually) -->
+            <!-- 2a. Heading for screen readers (hidden visually) -->
             <h2 class="visually-hidden">Products</h2>
 
             <!-- 2b. Toolbar: category and sort dropdowns -->
@@ -194,12 +194,14 @@
                     <h3 class="card-title">
                         <a href="product.html?id=2">Ana Dress</a>
                     </h3>
-
+                    
+                    <!-- Shown when "Buy it" is selected -->
                     <div class="card-info card-buy">
                         <p class="card-price" data-nok="899">899 kr</p>
                         <p class="card-sub">Sewn by Ana and her team in Portugal</p>
                     </div>
 
+                    <!-- Shown when "Make it" is selected -->
                     <div class="card-info card-make">
                         <p class="card-price" data-nok="125">125 kr</p>
                         <p class="card-sub">Level: Intermediate</p>
@@ -217,11 +219,13 @@
                         <a href="product.html?id=3">Emma Top</a>
                     </h3>
 
+                    <!-- Shown when "Buy it" is selected -->
                     <div class="card-info card-buy">
                         <p class="card-price" data-nok="899">899 kr</p>
                         <p class="card-sub">Sewn by Ana and her team in Portugal</p>
                     </div>
 
+                    <!-- Shown when "Make it" is selected -->
                     <div class="card-info card-make">
                         <p class="card-price" data-nok="125">125 kr</p>
                         <p class="card-sub">Level: Intermediate</p>
@@ -239,11 +243,13 @@
                         <a href="product.html?id=4">Mari Pants</a>
                     </h3>
 
+                    <!-- Shown when "Buy it" is selected -->
                     <div class="card-info card-buy">
                         <p class="card-price" data-nok="899">899 kr</p>
                         <p class="card-sub">Sewn by Ana and her team in Portugal</p>
                     </div>
 
+                    <!-- Shown when "Make it" is selected -->
                     <div class="card-info card-make">
                         <p class="card-price" data-nok="125">125 kr</p>
                         <p class="card-sub">Level: Intermediate</p>
@@ -355,9 +361,11 @@
     <!-- =====================================================
      PRODUCTS END
      ===================================================== -->
+
     <!-- =====================================================
      FOOTER START
      ===================================================== -->
+
     <footer class="site-footer">
         <div class="footer-columns">
 
@@ -399,6 +407,7 @@
         <!-- 4. Copyright -->
         <p class="footer-copy">© 2026 Arè Atelier. All rights reserved.</p>
     </footer>
+    
     <!-- =====================================================
      FOOTER END
      ===================================================== -->
