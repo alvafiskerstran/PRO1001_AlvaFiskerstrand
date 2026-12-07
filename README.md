@@ -45,6 +45,7 @@ All pages share the same header (with currency selector) and footer.
 No frameworks or build tools are used.
 
 ---
+
 ## How to run the project locally
 
 1. Clone the repository:
