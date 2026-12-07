@@ -107,10 +107,10 @@ They will be replaced with Arè Atelier's own photos.
 | Product | Pinterest |
 |---|---|
 | Elvira Top | [Pinterest](https://no.pinterest.com/pin/1123014857096811097/) |
-| Ana Dress | [Pinterest] (https://no.pinterest.com/pin/799389002657588841/) |
+| Ana Dress | [Pinterest](https://no.pinterest.com/pin/799389002657588841/) |
 | Emma Top | [Pinterest](https://no.pinterest.com/pin/810648001724021115/) |
 | Mari Pants | [Pinterest](https://no.pinterest.com/pin/400046379424229607/) |
-| Elsa Top | [Pinterest](https://no.pinterest.com/lens-search/) |
+| Elsa Top | [Pinterest](https://no.pinterest.com/pin/850195235941080264/) |
 | Hedda Dress | [Pinterest](https://no.pinterest.com/pin/1083960204100963088/) |
 | Sara Dress | [Pinterest](https://no.pinterest.com/pin/569986896611085450/) |
 | Thea Pants | [Pinterest](https://no.pinterest.com/pin/1123085225880136579/) |
