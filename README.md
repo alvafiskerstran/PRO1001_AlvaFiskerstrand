@@ -45,6 +45,41 @@ All pages share the same header (with currency selector) and footer.
 No frameworks or build tools are used.
 
 ---
+## How to run the project locally
+
+1. Clone the repository:
+or download it as a ZIP from GitHub (*Code → Download ZIP*) and unzip it.
+2. Open the project folder in Visual Studio Code.
+3. Install the extension **Live Server** (by Ritwick Dey).
+4. Right-click `index.html` and choose **Open with Live Server**.
+
+You can also open `index.html` directly in a browser.
+An internet connection is needed for the currency converter.
+
+**No API key is needed.** The Frankfurter API is free and open, so there is nothing to configure.
+
+---
+
+## API: Frankfurter
+
+The currency selector in the header uses the [Frankfurter API](https://frankfurter.dev) to get the exchange rate from NOK to the chosen currency.
+
+- **Endpoint used:** `https://api.frankfurter.dev/v2/rate/nok/{currency}`
+- **Code:** `js/currency.js`
+- **How it works:** When a currency is chosen, the rate is fetched with `fetch` and `async`/`await`, and all prices are converted.
+- **Loading state:** "Loading exchange rates..." is shown while waiting.
+- **Error handling:** If the API does not answer, the user gets a message and the prices are shown in NOK.
+- **Accessibility:** The messages are shown in an element with `aria-live="polite"`, so screen readers read them out.
+
+### Limitations, ethical considerations and possible bias
+
+- **Approximate prices:** The API gives mid-market reference rates, not the exact rate the customer pays at their bank, so converted prices are marked as approximate.
+- **Not real-time:** The rates are updated a few times a day.
+- **Dependency on an external service:** If the API is down, prices are shown in NOK only.
+- **Privacy:** According to the documentation, the API does not collect personal data. Only currency codes are sent.
+- **Bias:** The rates come from official sources (central banks). Currencies not covered by these sources are not available.
+
+---
 
 ## Accessibility and performance
 
@@ -67,9 +102,6 @@ No frameworks or build tools are used.
 - **Font:** The logo and headings use *Copperplate*, which is installed on Mac and iOS. Other devices show a fallback font.
 - **Product images:** Lighthouse suggested smaller images. I tested this, but the images lost visible quality, so I kept the original quality. This is the main reason for the lower performance score on mobile.
 - **Caching and security headers:** Lighthouse suggested longer cache lifetimes and security headers. These are set on the web server, not in the code, so they could not be changed when running the project locally.
-- **Product images** are placeholders found online, used only for this school project
-and not for commercial use. All rights belong to their owners.
-They will be replaced with Arè Atelier's own photos.
 
 ---
 
@@ -93,6 +125,8 @@ They will be replaced with Arè Atelier's own photos.
 - [W3C Web Accessibility Initiative (WAI)](https://www.w3.org/WAI/)
 - [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/)
 - [W3C Markup Validation Service](https://validator.w3.org/)
+- [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) – local development server
+- [Squoosh](https://squoosh.app) – image compression
 - Google Lighthouse (Chrome DevTools)
 - Claude (Anthropic) – used for translations, explaining new methods, and code review
 
