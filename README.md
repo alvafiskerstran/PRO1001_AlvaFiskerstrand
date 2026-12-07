@@ -1,6 +1,51 @@
 # PRO1001_AlvaFiskerstrand
 ---
 
+# Arè Atelier – Webshop
+
+A responsive webshop for **Arè Atelier**, a small clothing brand with timeless, ethically made clothes.
+Customers can choose to **buy** a finished piece,
+or **make** it themselves with a sewing pattern.
+
+This project was made as the final Project Assignment in *Frontend Essentials* at Oslo Nye Fagskole.
+It is a student-defined solution, approved by the teacher.
+
+---
+
+## Pages
+
+- **Products** (`index.html`): All products as cards. Switch between *Buy it* and *Make it*, filter by category and sort by price.
+- **Product** (`product.html`): One product (Elvira Top) with sizes, add to cart and details. Switches between *Buy it* and *Make it*.
+- **Contact** (`contact.html`): Contact form with validation in JavaScript.
+
+All pages share the same header (with currency selector) and footer.
+
+---
+
+## Features
+
+- **Buy it / Make it:** the same products are shown with either the product price, or the pattern price, level and time.
+- **Category filter and price sorting** on the products page.
+- **Currency converter:** prices can be shown in NOK, SEK, EUR or USD, using exchange rates from an API. The chosen currency is remembered on all pages.
+- **Responsive design** for mobile, tablet and desktop.
+- **Mobile menu** with hamburger button, submenus and search field.
+- **Form validation** in JavaScript, with clear error messages and a success message.
+- **Shopping cart** on the product page (counts the items added, see limitations).
+- **Accessibility:** semantic HTML, keyboard navigation, visible focus, skip link, labels and ARIA where needed.
+
+---
+
+## Technologies
+
+- HTML5 (semantic elements)
+- CSS3 (Flexbox, Grid, custom properties, media queries)
+- JavaScript (ES6+): `async`/`await`, `fetch`, classes, arrow functions, template literals, array methods
+- [Frankfurter API](https://frankfurter.dev) for exchange rates
+
+No frameworks or build tools are used.
+
+---
+
 ## Accessibility and performance
 
 - Tested with keyboard only (Tab, Shift + Tab, Enter, Space, arrow keys, Esc).
